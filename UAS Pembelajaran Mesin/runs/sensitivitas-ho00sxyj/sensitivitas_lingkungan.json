@@ -1,0 +1,215 @@
+{
+  "status": "berhenti_sebelum_test",
+  "mode_diminta": "reproduce",
+  "environment_differences": [
+    "packages"
+  ],
+  "decision_matches_reference": false,
+  "decision_differences": [
+    "hyperparameters"
+  ],
+  "reference_lock_sha256": "e3386a699383d014af64705de58edcc65bc9efcf3c8f12464bad65aa5be7610b",
+  "proposed_decision": {
+    "dataset": {
+      "name": "Steel Industry Energy Consumption",
+      "url": "https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption",
+      "doi": "10.24432/C52G8C",
+      "sha256": "9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc"
+    },
+    "target": {
+      "column": "Usage_kWh",
+      "positive_operator": ">",
+      "limit_kwh": 59.26,
+      "q": 0.8,
+      "interpolation": "linear",
+      "source": "Latih P11"
+    },
+    "features": {
+      "input": [
+        "timestamp"
+      ],
+      "derived": [
+        "slot_tipe_hari",
+        "hari_pekan"
+      ],
+      "horizon_minutes": 15,
+      "preprocessing": [
+        "kalender",
+        "onehot_ignore",
+        "scale_sparse"
+      ]
+    },
+    "partitions": [
+      {
+        "partition": "Latih P11",
+        "n": 23999,
+        "first_index": 0,
+        "last_index": 23998,
+        "start": "2018-01-01 00:00:00",
+        "end": "2018-09-07 23:30:00"
+      },
+      {
+        "partition": "Gap P11 sebelum validasi",
+        "n": 1,
+        "first_index": 23999,
+        "last_index": 23999,
+        "start": "2018-09-07 23:45:00",
+        "end": "2018-09-07 23:45:00"
+      },
+      {
+        "partition": "Validasi P11",
+        "n": 4799,
+        "first_index": 24000,
+        "last_index": 28798,
+        "start": "2018-09-08 00:00:00",
+        "end": "2018-10-27 23:30:00"
+      },
+      {
+        "partition": "Gap sebelum test",
+        "n": 1,
+        "first_index": 28799,
+        "last_index": 28799,
+        "start": "2018-10-27 23:45:00",
+        "end": "2018-10-27 23:45:00"
+      },
+      {
+        "partition": "Test terkunci",
+        "n": 6240,
+        "first_index": 28800,
+        "last_index": 35039,
+        "start": "2018-10-28 00:00:00",
+        "end": "2018-12-31 23:45:00"
+      },
+      {
+        "partition": "Pengembangan",
+        "n": 28798,
+        "first_index": 0,
+        "last_index": 28798,
+        "start": "2018-01-01 00:00:00",
+        "end": "2018-10-27 23:30:00"
+      }
+    ],
+    "folds": [
+      {
+        "fold": 1,
+        "train_dev_range_inclusive": [
+          0,
+          24001
+        ],
+        "validation_dev_range_inclusive": [
+          24003,
+          24961
+        ],
+        "gap_sorted_index": 24003
+      },
+      {
+        "fold": 2,
+        "train_dev_range_inclusive": [
+          0,
+          24960
+        ],
+        "validation_dev_range_inclusive": [
+          24962,
+          25920
+        ],
+        "gap_sorted_index": 24962
+      },
+      {
+        "fold": 3,
+        "train_dev_range_inclusive": [
+          0,
+          25919
+        ],
+        "validation_dev_range_inclusive": [
+          25921,
+          26879
+        ],
+        "gap_sorted_index": 25921
+      },
+      {
+        "fold": 4,
+        "train_dev_range_inclusive": [
+          0,
+          26878
+        ],
+        "validation_dev_range_inclusive": [
+          26880,
+          27838
+        ],
+        "gap_sorted_index": 26880
+      },
+      {
+        "fold": 5,
+        "train_dev_range_inclusive": [
+          0,
+          27837
+        ],
+        "validation_dev_range_inclusive": [
+          27839,
+          28797
+        ],
+        "gap_sorted_index": 27839
+      }
+    ],
+    "fold_validation_size": 959,
+    "fold_gap_slots": 1,
+    "model": "Logistic Regression",
+    "estimator": "LogisticRegression",
+    "hyperparameters": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1500,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 1e-08,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "grid_best_params": {
+      "klasifier__C": 1.0,
+      "klasifier__class_weight": null
+    },
+    "scoring": "average_precision",
+    "scoring_input": "predict_proba for class 1",
+    "threshold": 0.5,
+    "threshold_operator": ">=",
+    "threshold_grid": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "fp_cost": 1,
+    "fn_cost": 4,
+    "daily_capacity": 32,
+    "oof_has_capacity_feasible_threshold": true,
+    "threshold_policy": "Min OOF cost among capacity-feasible thresholds, max recall, max threshold",
+    "fallback_if_no_feasible_threshold": "Same ranking across all OOF thresholds; diagnostic only",
+    "date_basis": "literal end timestamp of target slot",
+    "complete_day_slots": 96,
+    "seed": 42
+  },
+  "cv_best_AP": 0.45462052527582386,
+  "test_probability_calls": 0
+}

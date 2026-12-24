@@ -1,0 +1,8 @@
+klaim_bagian_artikel,bagian_notebook,id_tabel_gambar,metrik_angka,partisi_fold,catatan_keterbatasan
+"Sumber, atribusi, lisensi, dan audit","4–5, 11","T01, T15, T16","35,040 slot; SHA-256 9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc; 0 sel hilang",CSV lengkap,Satu pabrik dan satu tahun
+Definisi kelas dan pemisahan,6,"T02, T03","Usage_kWh > 59.26; 28,798 pengembangan; 6,240 test",Latih P11 untuk P80; pengembangan/test kronologis,Dua gap P11 dikeluarkan
+"Pemeringkatan, stabilitas, komputasi",9,"T04, T05, G01",Dummy prior 0.13326 ± 0.06954; Logistic Regression 0.45462 ± 0.20138; Decision Tree 0.21213 ± 0.08828; MLP 0.44400 ± 0.21271,Validasi fold 1–5,Train fold saling tumpang tindih; perbandingan deskriptif
+Trade-off parameter,10,T06,Logistic Regression; best AP 0.45462; perubahan +0.00000 AP,Validasi fold 1–5,Fold yang sama untuk seleksi kandidat dan tuning
+"Ambang, biaya dan kapasitas",10,"T07, T08, T09, G02",p ≥ 0.50; biaya 1336; 48 hari lengkap,4795 slot OOF,Biaya ilustratif; kapasitas dinilai pada hari lengkap
+Kinerja final dan kalibrasi,11,"T10–T14, G03–G05",AP 0.63418; ROC-AUC 0.91620; Brier 0.08722,Test model terkunci,Periode pernah dipakai pada tugas terdahulu
+Kesalahan dan dampak,12–13,"T11, T17, G05, G06",490 FP; 337 FN; 0 hari di atas kapasitas,Test model terkunci,Penyebab kesalahan dan kapasitas nyata belum terverifikasi

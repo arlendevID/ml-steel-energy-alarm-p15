@@ -1,0 +1,12 @@
+column,dtype,missing,availability
+date,object,0,Timestamp tujuan; tersedia sebagai kalender sebelum slot.
+Usage_kWh,float64,0,Konsumsi akhir slot; hanya dipakai untuk membentuk target.
+Lagging_Current_Reactive.Power_kVarh,float64,0,Daya reaktif terukur pada slot tujuan; dikeluarkan.
+Leading_Current_Reactive_Power_kVarh,float64,0,Daya reaktif terukur pada slot tujuan; dikeluarkan.
+CO2(tCO2),float64,0,Potensi proksi energi dengan waktu ketersediaan tak terverifikasi; dikeluarkan.
+Lagging_Current_Power_Factor,float64,0,Faktor daya hasil pengukuran slot; dikeluarkan.
+Leading_Current_Power_Factor,float64,0,Faktor daya hasil pengukuran slot; dikeluarkan.
+NSM,int64,0,Tersedia dari kalender; kolom CSV dipakai untuk audit.
+WeekStatus,object,0,Tersedia dari kalender; kolom CSV dipakai untuk audit.
+Day_of_week,object,0,Tersedia dari kalender; kolom CSV dipakai untuk audit.
+Load_Type,object,0,Asal dan waktu tersedianya label beban belum terverifikasi; dikeluarkan.

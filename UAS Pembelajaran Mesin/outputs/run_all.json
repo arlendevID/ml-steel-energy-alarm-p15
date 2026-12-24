@@ -1,0 +1,27 @@
+{
+  "run_all": "lulus",
+  "engine": "NotebookClient dengan kernel IPython baru",
+  "notebook_sections": 18,
+  "cells": 42,
+  "code_cells": 21,
+  "kernel_run_all_seconds": 15.807581899993238,
+  "error_outputs": 0,
+  "checklist_checked": 14,
+  "checklist_total": 17,
+  "project_summary_words": 251,
+  "colab_directly_executed": false,
+  "input_sha256_unchanged": {
+    "Tugas-16 UAS/05_UAS_Notebook_Artikel_Ilmiah_Pembelajaran_Mesin.ipynb": "65972f48c35d316a4b12434b596b6c8f14de6d7b96bf52d5db56606a07d5bb17",
+    "Tugas-16 UAS/panduan_uas_individu_artikel_ilmiah_pembelajaran_mesin.md": "8b217546e5c3dea948f8ef374447a8a7057769ca265964863a0acb597699e9d2",
+    "data/Steel_industry_data.csv": "9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc",
+    "Tugas-10/241730003_Arlen_Prima_Dinova_P10_TugasML.ipynb": "3a9ab12aaca2e492595f9266922b16a6146c84bf9c31f880720bab7f5b89f049",
+    "Tugas-11/241730003_Arlen_Prima_Dinova_P11_TugasML.ipynb": "fb88bc73ab67b08d1c4d09cbb3490626d465a3380d90538da76f23e4d9785082",
+    "Tugas-12/241730003_Arlen_Prima_Dinova_P12_TugasML.ipynb": "380ac88736973788db9a714a3b4079bc2b2d46272d10def635fd4c291f61809b",
+    "Tugas-13/241730003_Arlen_Prima_Dinova_P13_TugasML.ipynb": "ae71bfe31c706f6577c5695fcdad6fc98640db46362dda616714db3764246bb9"
+  },
+  "notebook_sha256": "bb8bc3fbd1c358144cb3bcea5ef69aad2c48d87c9d86a9c63373ab1f37836f58",
+  "reference_lock_sha256": "e3386a699383d014af64705de58edcc65bc9efcf3c8f12464bad65aa5be7610b",
+  "prediction_csv_sha256": "eb2f8de4fb2d8fed80a02526f4a9bec9d36c8c3fc1876df0ad29e90009c55df8",
+  "locked_reproduction_prediction_csv_byte_identical": true,
+  "reproduction_run": "runs/reproduksi-o2aun0it"
+}

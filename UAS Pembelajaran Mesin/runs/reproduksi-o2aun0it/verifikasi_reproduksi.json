@@ -1,0 +1,10 @@
+{
+  "status": "lulus",
+  "reference_lock_sha256": "e3386a699383d014af64705de58edcc65bc9efcf3c8f12464bad65aa5be7610b",
+  "prediction_csv_sha256": "eb2f8de4fb2d8fed80a02526f4a9bec9d36c8c3fc1876df0ad29e90009c55df8",
+  "prediction_csv_byte_identical": true,
+  "float_precision": "round_trip",
+  "AP_from_csv": 0.6341761423849533,
+  "ROC_AUC_from_csv": 0.9161956427618931,
+  "test_probability_calls": 1
+}

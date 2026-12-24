@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simulasi Kapasitas Operator Pabrik Baja · P15</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0F4C5C;color:#F8FAFC;font:clamp(16px,1.25vw,18px)/1.48 "Segoe UI",system-ui,Arial,sans-serif;padding:28px 18px 42px}
+  main{max-width:1080px;margin:0 auto}
+  header,footer,.choices,.stats{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  header{justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:12px;font-size:0.86em}
+  h1{font-size:clamp(30px,4.5vw,52px);line-height:1.08;font-weight:800;margin:20px 0 10px;letter-spacing:-0.02em}
+  .lead{max-width:820px;color:#E2E8F0;margin-bottom:20px;font-size:0.98em}
+  .board{background:#FFFFFF;color:#0F172A;padding:clamp(20px,3vw,34px);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+  .board h2{font-size:clamp(22px,2.5vw,30px);margin-bottom:8px;color:#0F4C5C}
+  .board p{margin-bottom:10px;color:#334155}
+  label{display:inline-flex;flex-direction:column;gap:5px;font-size:0.86em;font-weight:700;color:#475569}
+  button,select{font:inherit;padding:9px 14px;border-radius:7px;border:1px solid #94A3B8;cursor:pointer}
+  select{background:#F8FAFC;color:#0F172A;min-width:210px}
+  button{background:#0F4C5C;color:#FFFFFF;border-color:#0F4C5C;font-weight:700}
+  button:hover{background:#0B3A46}
+  button.alt{background:#F1F5F9;color:#0F172A;border-color:#CBD5E1}
+  button.alt:hover{background:#E2E8F0}
+  button.warn{background:#9A3412;border-color:#9A3412}
+  button.warn:hover{background:#7C2D12}
+  button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #F59E0B;outline-offset:2px}
+  .stats{align-items:stretch;margin:16px 0}
+  .stat{flex:1;min-width:140px;border-top:4px solid #0F4C5C;background:#F8FAFC;padding:12px 13px;border-radius:6px}
+  .stat.alert{border-top-color:#9A3412;background:#FFF7ED}
+  .stat.ok{border-top-color:#166534;background:#F0FDF4}
+  .stat strong{font-size:clamp(24px,3vw,34px);display:block;line-height:1.15;color:#0F172A}
+  .stat span{font-size:0.8em;color:#475569;font-weight:600}
+  .verdict-ok{color:#166534}
+  .verdict-bad{color:#9A3412}
+  table{width:100%;border-collapse:collapse;font-size:0.85em;margin-top:14px}
+  th{background:#E6F2F5;color:#0F4C5C;padding:7px 9px;text-align:right;font-weight:700;border-bottom:2px solid #0F4C5C}
+  th:first-child,td:first-child{text-align:left}
+  td{padding:6.5px 9px;text-align:right;border-bottom:1px solid #E2E8F0}
+  tr.selected td{background:#E6F2F5;font-weight:700;color:#0F4C5C}
+  tr.best td{outline:2px solid #166534}
+  tr.infeasible td{color:#9A3412}
+  a{color:#FDE68A;font-weight:700;text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{justify-content:space-between;border-top:1px solid rgba(255,255,255,.28);padding-top:14px;margin-top:20px;font-size:0.82em;color:#CBD5E1}
+  section[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <b>Pembelajaran Mesin · Arlen Prima Dinova (241730003)</b>
+    <span>Simulasi Kapasitas &amp; Sensitivitas Ambang OOF</span>
+  </header>
+
+  <h1>Berapa alarm yang sanggup ditinjau petugas hari ini?</h1>
+  <p class="lead">
+    Uji bagaimana perubahan <strong>biaya kesalahan (FN)</strong> dan <strong>kapasitas inspeksi harian</strong> menggeser pilihan ambang terbaik pada <strong>4.795 prediksi out-of-fold (OOF)</strong> (48 hari lengkap + 2 hari parsial, sumber: <code>T08_threshold_oof.csv</code>).
+  </p>
+
+  <div class="board">
+    <section id="setup">
+      <h2>1. Tentukan skenario operasional</h2>
+      <p>Asumsikan 1 alarm palsu (<strong>FP</strong>) berbiaya 1 unit. Ubah bobot biaya lonjakan terlewat (<strong>FN</strong>) dan batas puncak alarm harian per hari lengkap:</p>
+      <div class="choices" style="margin:12px 0 18px;">
+        <label>Biaya lonjakan terlewat (FN)
+          <select id="cost">
+            <option value="1">1 unit (FP = FN)</option>
+            <option selected value="4">4 unit (skenario studi)</option>
+            <option value="8">8 unit (FN sangat mahal)</option>
+          </select>
+        </label>
+        <label>Kapasitas puncak alarm/hari
+          <select id="cap">
+            <option value="21">21 alarm/hari (tim ketat)</option>
+            <option selected value="32">32 alarm/hari (skenario studi)</option>
+            <option value="40">40 alarm/hari (tim longgar)</option>
+          </select>
+        </label>
+      </div>
+      <p>Pilih salah satu ambang kandidat untuk melihat konsekuensinya:</p>
+      <div class="choices" id="ruleButtons"></div>
+    </section>
+
+    <section id="result" hidden aria-live="polite">
+      <h2 id="verdict"></h2>
+      <div class="stats" id="stats"></div>
+      <p id="explain"></p>
+      <p id="compare" style="font-weight:700;color:#0F4C5C;"></p>
+
+      <table id="oofTable">
+        <thead>
+          <tr>
+            <th>Ambang (τ)</th>
+            <th>Alarm OOF</th>
+            <th>FP</th>
+            <th>FN</th>
+            <th>Recall</th>
+            <th>Puncak/hari</th>
+            <th>Biaya Total</th>
+            <th>Status Kapasitas</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div class="choices" style="margin-top:18px;">
+        <button id="shock" class="warn">Putaran kedua · kapasitas turun ke 21 alarm/hari</button>
+        <button id="again" class="alt">Ubah skenario</button>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Bukti numerik: 4.795 slot OOF (48 hari lengkap + 2 parsial) · T08_threshold_oof.csv · Skenario biaya bersifat ilustratif</span>
+    <a href="Demo_Alarm_Energi_Baja.html">Jalankan prediksi satu slot 15 menit ↗</a>
+  </footer>
+</main>
+<script>
+const ROWS = [{"threshold":0.3,"FP":885,"FN":75,"TP":564,"alarms":1449,"recall":88.26,"precision":38.92,"max_day":43,"days_over_32":35},{"threshold":0.35,"FP":796,"FN":100,"TP":539,"alarms":1335,"recall":84.35,"precision":40.37,"max_day":41,"days_over_32":35},{"threshold":0.4,"FP":682,"FN":138,"TP":501,"alarms":1183,"recall":78.4,"precision":42.35,"max_day":39,"days_over_32":20},{"threshold":0.45,"FP":636,"FN":154,"TP":485,"alarms":1121,"recall":75.9,"precision":43.26,"max_day":33,"days_over_32":1},{"threshold":0.5,"FP":592,"FN":186,"TP":453,"alarms":1045,"recall":70.89,"precision":43.35,"max_day":32,"days_over_32":0},{"threshold":0.55,"FP":410,"FN":293,"TP":346,"alarms":756,"recall":54.15,"precision":45.77,"max_day":32,"days_over_32":0},{"threshold":0.6,"FP":200,"FN":493,"TP":146,"alarms":346,"recall":22.85,"precision":42.2,"max_day":21,"days_over_32":0},{"threshold":0.65,"FP":74,"FN":599,"TP":40,"alarms":114,"recall":6.26,"precision":35.09,"max_day":11,"days_over_32":0},{"threshold":0.7,"FP":4,"FN":634,"TP":5,"alarms":9,"recall":0.78,"precision":55.56,"max_day":3,"days_over_32":0}];
+const el = id => document.getElementById(id);
+const fmtT = v => Number(v).toFixed(2).replace(".", ",");
+const fmtN = v => Number(v).toLocaleString("id-ID");
+
+let selectedIdx = ROWS.findIndex(r => r.threshold === 0.50);
+
+// Render tombol ambang utama (0.40, 0.45, 0.50, 0.55, 0.60)
+const rb = el("ruleButtons");
+[0.40, 0.45, 0.50, 0.55, 0.60].forEach(th => {
+  const b = document.createElement("button");
+  b.textContent = "Ambang " + fmtT(th);
+  if (th === 0.50) b.className = "alt";
+  b.onclick = () => {
+    selectedIdx = ROWS.findIndex(r => r.threshold === th);
+    render();
+  };
+  rb.appendChild(b);
+});
+
+function render() {
+  const k = +el("cost").value;
+  const cap = +el("cap").value;
+  const d = ROWS[selectedIdx];
+  const bill = r => r.FP + k * r.FN;
+  const feasible = ROWS.filter(r => r.max_day <= cap);
+  const best = feasible.sort((a, b) => bill(a) - bill(b) || b.recall - a.recall || b.threshold - a.threshold)[0];
+  const ok = d.max_day <= cap;
+
+  const v = el("verdict");
+  v.className = ok ? "verdict-ok" : "verdict-bad";
+  v.textContent = "Ambang " + fmtT(d.threshold) + (ok
+    ? " — MEMENUHI kapasitas tim (puncak " + d.max_day + " ≤ " + cap + " alarm/hari)"
+    : " — MELANGGAR kapasitas tim (puncak " + d.max_day + " > " + cap + " alarm/hari)");
+
+  el("stats").innerHTML = [
+    [fmtN(d.alarms), "total alarm OOF", ok ? "ok" : "alert"],
+    [fmtN(d.FP), "alarm palsu (FP)", ""],
+    [fmtN(d.FN), "lonjakan terlewat (FN)", "alert"],
+    [fmtN(bill(d)), "unit biaya total", ""],
+    [d.recall.toFixed(2).replace(".", ",") + "%", "recall OOF", ""],
+  ].map(([val, lbl, cls]) => `<div class="stat ${cls}"><strong>${val}</strong><span>${lbl}</span></div>`).join("");
+
+  el("explain").textContent = `Perhitungan biaya (skenario FP=1, FN=${k}): ${fmtN(d.FP)} + ${k} × ${fmtN(d.FN)} = ${fmtN(bill(d))} unit pada 4.795 slot OOF.`;
+  el("compare").textContent = best
+    ? `Rekomendasi optimal layak untuk kapasitas ≤ ${cap} alarm/hari dan biaya FN=${k}: ambang ${fmtT(best.threshold)} (biaya ${fmtN(bill(best))} unit, puncak ${best.max_day} alarm/hari, recall ${best.recall.toFixed(2).replace(".", ",")}%).`
+    : `Tidak ada kandidat ambang pada daftar yang memenuhi kapasitas ≤ ${cap} alarm/hari.`;
+
+  const tb = el("oofTable").querySelector("tbody");
+  tb.innerHTML = "";
+  ROWS.forEach((r, idx) => {
+    const isOk = r.max_day <= cap;
+    const tr = document.createElement("tr");
+    if (idx === selectedIdx) tr.classList.add("selected");
+    if (!isOk) tr.classList.add("infeasible");
+    tr.style.cursor = "pointer";
+    tr.onclick = () => { selectedIdx = idx; render(); };
+    const isBest = best && r.threshold === best.threshold;
+    tr.innerHTML = `
+      <td>${fmtT(r.threshold)}${isBest ? " ★ Optimal" : ""}</td>
+      <td>${fmtN(r.alarms)}</td>
+      <td>${fmtN(r.FP)}</td>
+      <td>${fmtN(r.FN)}</td>
+      <td>${r.recall.toFixed(2).replace(".", ",")}%</td>
+      <td>${r.max_day}</td>
+      <td>${fmtN(bill(r))}</td>
+      <td>${isOk ? "Layak" : "Lewat batas"}</td>`;
+    tb.appendChild(tr);
+  });
+
+  el("shock").hidden = cap === 21;
+  el("setup").hidden = true;
+  el("result").hidden = false;
+}
+
+el("cost").onchange = () => { if (!el("result").hidden) render(); };
+el("cap").onchange = () => { if (!el("result").hidden) render(); };
+el("shock").onclick = () => { el("cap").value = "21"; render(); };
+el("again").onclick = () => { el("result").hidden = true; el("setup").hidden = false; };
+</script>
+</body>
+</html>

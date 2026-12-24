@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistem Alarm Energi Industri Baja · Demo Publik P15</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#F1F5F9;color:#0F172A;font:16px/1.55 "Segoe UI",system-ui,Arial,sans-serif;padding:40px 18px}
+  main{max-width:860px;margin:0 auto;background:#FFFFFF;border:1px solid #CBD5E1;border-top:6px solid #0F4C5C;border-radius:12px;padding:34px 36px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#0F4C5C;margin-bottom:8px}
+  h1{font-size:clamp(26px,3.6vw,34px);line-height:1.18;font-weight:800;margin-bottom:10px}
+  p.lead{color:#475569;margin-bottom:24px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:24px}
+  .card{border:1px solid #CBD5E1;border-radius:10px;padding:20px;background:#F8FAFC;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+  .card h2{font-size:18px;color:#0F4C5C;margin-bottom:4px}
+  .card p{font-size:14px;color:#334155}
+  a.btn{display:inline-block;text-align:center;background:#0F4C5C;color:#FFFFFF;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:7px;font-size:14px}
+  a.btn:hover{background:#0B3A46}
+  a.btn.alt{background:#FFFFFF;color:#0F4C5C;border:1.5px solid #0F4C5C}
+  a.btn.alt:hover{background:#E6F2F5}
+  .stats{display:flex;gap:12px;flex-wrap:wrap;border-top:1px solid #E2E8F0;padding-top:16px;margin-bottom:18px;font-size:13px;color:#334155}
+  .stats span{background:#E6F2F5;color:#0F4C5C;padding:4px 10px;border-radius:999px;font-weight:700}
+  footer{font-size:12.5px;color:#64748B;border-top:1px solid #E2E8F0;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  footer a{color:#0F4C5C;font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Tugas 15 · Machine Learning · UIN SMH Banten</div>
+  <h1>Klasifikasi Konsumsi Energi Tinggi pada Industri Baja</h1>
+  <p class="lead">Arlen Prima Dinova (<strong>241730003</strong> · Kelas 5 INF A) — Hub demo interaktif berbasis browser (berjalan penuh tanpa server) dari arsip terkunci proyek UAS.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div>
+        <h2>Demo 1 · Prediksi Slot 15 Menit</h2>
+        <p>Jelajahi seluruh <strong>6.240 slot uji terkunci</strong> (28 Okt–31 Des 2018), coba 4 kasus preset (TN, TP, FN akhir pekan, FP), dan lihat ringkasan segmen <code>T17</code>.</p>
+      </div>
+      <a class="btn" href="Demo_Alarm_Energi_Baja.html">Buka Demo Prediksi ↗</a>
+    </div>
+    <div class="card">
+      <div>
+        <h2>Demo 2 · Simulasi Operator</h2>
+        <p>Ubah <strong>biaya FN (1/4/8)</strong> dan <strong>kapasitas harian (21/32/40)</strong> untuk melihat pergeseran ambang optimal pada <strong>4.795 slot OOF</strong> (<code>T08</code>).</p>
+      </div>
+      <a class="btn alt" href="Simulasi_Operator_Pabrik.html">Buka Simulasi Kapasitas ↗</a>
+    </div>
+  </div>
+
+  <div class="stats">
+    <span>Logistic Regression (C=1,0)</span>
+    <span>CV AP: 0,45462 ± 0,20138</span>
+    <span>Test AP: 0,63418</span>
+    <span>ROC-AUC: 0,91620</span>
+    <span>Brier: 0,08722</span>
+    <span>0/65 hari &gt; 32 alarm</span>
+  </div>
+
+  <footer>
+    <span>Dataset: UCI Steel Industry Energy Consumption (DOI 10.24432/C52G8C), CC BY 4.0</span>
+    <span><a href="https://github.com/arlendevID/ml-steel-energy-alarm-p15">Lihat Repositori GitHub ↗</a></span>
+  </footer>
+</main>
+</body>
+</html>

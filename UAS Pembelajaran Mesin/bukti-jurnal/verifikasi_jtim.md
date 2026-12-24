@@ -1,0 +1,8 @@
+# Pemeriksaan calon jurnal · 4 Desember 2026 WIB
+
+- **Jurnal Informatika dan Multimedia (JTIM).** Politeknik Negeri Malang, dikelola D3 Manajemen Informatika Polinema Kediri. P-ISSN 2252-486X dan E-ISSN 2548-4710. [Laman resmi](https://jurnal.polinema.ac.id/index.php/jtim)
+- **Cakupan.** Machine Learning disebut secara eksplisit. Prediksi energi adalah konteks aplikasi studi. [Focus & Scope](https://jurnal.polinema.ac.id/index.php/jtim/topics)
+- **Akreditasi.** Dalam telaah QC, supervisor berhasil membuka profil resmi SINTA 16181 dan melaporkan bahwa kolom **Current Accreditation** menampilkan **Sinta 4**. Pengumuman resmi penerbit tertanggal 9 April 2026 juga menyebut perolehan akreditasi SINTA 4. Penelusuran Codex dapat membuka pengumuman penerbit, sementara akses ulang langsung ke profil SINTA tidak berhasil melalui alat penelusuran yang tersedia. Nomor SK dan masa berlaku akreditasi masih perlu dikonfirmasi. [Profil resmi SINTA](https://sinta.kemdiktisaintek.go.id/journals/profile/16181) · [Pengumuman penerbit](https://jurnal.polinema.ac.id/index.php/jtim/announcement/view/27) · [ARJUNA](https://arjuna.kemdiktisaintek.go.id/#/pengumuman/706)
+- **Template.** Laman resmi menawarkan template Indonesia dan Inggris serta Author Agreement Statement. Tautan Indonesia membuka dokumen berjudul Template-JTIM.docx. Isi dan versi internal dokumen belum diperiksa. Pedoman penulis menyebut 6–10 halaman dan judul maksimal 12 kata. [Template resmi](https://jurnal.polinema.ac.id/index.php/jtim/templates) · [Panduan penulis](https://jurnal.polinema.ac.id/index.php/jtim/authors-guide)
+
+**Status artikel** Draf. Nomor manuskrip, tanggal submission, dan bukti editorial belum tersedia.

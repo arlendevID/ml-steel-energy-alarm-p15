@@ -1,0 +1,17 @@
+{
+  "rows": 35040,
+  "columns": 11,
+  "start": "2018-01-01 00:00:00",
+  "end": "2018-12-31 23:45:00",
+  "missing": 0,
+  "duplicate_rows": 0,
+  "duplicate_timestamps": 0,
+  "raw_backward_steps": 365,
+  "raw_steps_longer_than_15_minutes": 364,
+  "sorted_non_15min_steps": 0,
+  "calendar_consistent": {
+    "NSM": true,
+    "Day_of_week": true,
+    "WeekStatus": true
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "status": "lulus",
+  "verified_project_conditions": [
+    "Sumber, lisensi dan masalah nyata (4–5)",
+    "Unit, fitur, target, pengguna dan keputusan (2, 5, 7)",
+    "Audit data, pipeline, dan batas leakage (5–7, 11)",
+    "Dummy dan tiga kandidat (8–9)",
+    "Data, pipeline, fold dan metrik identik (6–9)",
+    "Metrik per fold, mean dan SD (9)",
+    "Seleksi kandidat hanya pada validasi (9)",
+    "Grid hanya pada kandidat terpilih (10)",
+    "Evaluasi test satu model setelah lock (10–11)",
+    "Performa, stabilitas, komputasi dan interpretabilitas (8–9)",
+    "Tiga analisis kesalahan berdasarkan hasil (12)",
+    "Keterbatasan, risiko, etika dan penggunaan (12–13, 16)",
+    "Run All, README, requirements dan dataset beratribusi (3–4, 17)"
+  ],
+  "prediction_csv_sha256": "eb2f8de4fb2d8fed80a02526f4a9bec9d36c8c3fc1876df0ad29e90009c55df8",
+  "locked_reproduction_prediction_csv_byte_identical": true,
+  "notebook": "241730003_Arlen_Prima_Dinova_UAS_Pembelajaran_Mesin.ipynb",
+  "notebook_sha256": "bb8bc3fbd1c358144cb3bcea5ef69aad2c48d87c9d86a9c63373ab1f37836f58",
+  "summary_words": 251,
+  "conclusion_words": 348,
+  "figures": {
+    "G01_cv.png": {
+      "width": 4145,
+      "height": 1553,
+      "dpi": 360
+    },
+    "G02_threshold_oof.png": {
+      "width": 3101,
+      "height": 2202,
+      "dpi": 360
+    },
+    "G03_roc_pr_test.png": {
+      "width": 3857,
+      "height": 1607,
+      "dpi": 360
+    },
+    "G04_kalibrasi_test.png": {
+      "width": 3425,
+      "height": 1481,
+      "dpi": 360
+    },
+    "G05_matriks_alarm_test.png": {
+      "width": 4001,
+      "height": 1499,
+      "dpi": 360
+    },
+    "G06_kelompok_error.png": {
+      "width": 3821,
+      "height": 1481,
+      "dpi": 360
+    }
+  },
+  "colab": "Colab belum diuji langsung. Lingkungan nonreferensi menjalankan pengembangan saja bila dependensinya kompatibel.",
+  "notebook_previous_sha256": "817f2dce31ff444ff23476278ee459ef798cbe3e3e73e5b2a892ebf98c322bb2",
+  "reference_lock_sha256": "e3386a699383d014af64705de58edcc65bc9efcf3c8f12464bad65aa5be7610b",
+  "reference_dataset_sha256": "9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc",
+  "official_results_preserved_sha256": {
+    "audit_struktur.json": "a3d2b6679450afc7f6d229f0d162ec7e210638da390cf7a4da898b55dfa5cb18",
+    "environment.json": "9bb74bbf6da399cdbc7ad58fae06ac91251601afcb7de11d183e92fb0164f2a3",
+    "G01_cv.png": "8cb5d471f25a21e4905c23dc52043d8f38c0a47ffe7622f4b9774f3aabd10c1a",
+    "G02_threshold_oof.png": "2f27e1e2c046d30afac619d14bb48d8485a00a277b94292da61b13338385fb45",
+    "G03_roc_pr_test.png": "a4b32e55a4400bf51320e7737e2e107cab150b7a9e376038a66e2a5702b00690",
+    "G04_kalibrasi_test.png": "286a202be57369f836baa84f8d57db443e6d4caa11d778a91a51065ed3dc2ede",
+    "G05_matriks_alarm_test.png": "ec367da578d9931200edeb2401da4a85da2a96a7bb9064d3aaff5904672c46ef",
+    "G06_kelompok_error.png": "bcd58c3eb1badba2b17250fbc2700c398dc07c7393d023dac1e6b23e722352fb",
+    "konfigurasi_final.json": "e3386a699383d014af64705de58edcc65bc9efcf3c8f12464bad65aa5be7610b",
+    "model_awal.json": "22bf3eba106274cba163a5bea49894c1dbbc5bd90c520e2452f15b66bcf70736",
+    "ringkasan_hasil.json": "70a5143da748e2e4d9787af4f4b76302b16f976b6e1775f43c150cd96fe5d2ba",
+    "ringkasan_hasil_artikel.md": "82376fcda2db0f4d5e9282b08b62088ac4c822c4e0ce6258e3aab8f1de63a824",
+    "T01_audit_kolom.csv": "0fe18e6e825523da773510216906fb4093661f4f2b0075707eb17a253bba1fbb",
+    "T02_partisi.csv": "c3e9853746b6c0e8e766e748b6051b2da532df502d9a5cac12b32f46ca315eca",
+    "T03_fold.csv": "19c2ad40fb975988ff3a264bd423b7004da2e61355acfd66e6e52626f5a839bd",
+    "T04_skor_fold.csv": "cd4d45b89187674663f20b47820e42b7307fa01b534496de13a6dca1574fb02c",
+    "T05_ringkasan_cv.csv": "a8e71b8b535ed7bba1d0e6b8fc6fdf10a4c9f3641a962828cccd4f613905a353",
+    "T06_grid.csv": "c3c9e12796fa4de02327acf29a8a8d31ee03869197589e321c29a7e78ce2562f",
+    "T07_oof.csv": "b2b709318d4b266ca744bca499f20b19fb4de4537322cb5b89b5f392265545e4",
+    "T08_threshold_oof.csv": "a9b0fa5323dd5cc969f345b412169e770b44595db6543c26da5c69cee14e64d5",
+    "T09_alarm_harian_oof.csv": "358503ead92af71f3e0e573c4e4fb9d0fffd1b1dd97bb8b1193c36eb60adc083",
+    "T10_metrik_test.csv": "e9a927c76c4d77ca2cfba56bc579ef1043fd64fa4b89ffc4bcfe49436e167514",
+    "T11_alarm_harian_test.csv": "c2475cfd7e2f29162950e53c1cebc2cc14bddb7ab21ffb2eca27f7400c5f1a0c",
+    "T12_prediksi_test.csv": "eb2f8de4fb2d8fed80a02526f4a9bec9d36c8c3fc1876df0ad29e90009c55df8",
+    "T13_partisi_test.csv": "3b7c1caf19ee13bc20d451cab24f7eda0013b0d150943aad8e224dc36d6242ec",
+    "T14_kalibrasi_test.csv": "4ec4e636a8a4ee145e2a2241908bf584cbfafb2aa9b0db8cdadeadde5db5b0f5",
+    "T15_audit_numerik.csv": "634f3aabf9ee44c4f026d17ce2645bd2aa7b45fc5a08a4e3047e2a7589aba4e3",
+    "T16_outlier_prevalensi.csv": "510cbdafe356261883568beb1ef516c31d4a3ddda66020cc274c8f900d115f1b",
+    "T17_kelompok_error.csv": "eeefb158a2d62db28f298b39745dea41ff3b1fa47aa3f439941de7d3261f547e",
+    "T18_evidence_mapping.csv": "5f82c8c9b4501c49c687f84357bb8fa6f86335d0f504170846d442430199fc2b",
+    "T19_warning.csv": "fa0104facd4fba7a10ed3bb96b42a7f566ac215fda6ef36a516bb8ff937e49ab",
+    "test_final.json": "0f7e0ed8bb7e0357e63c55be3811c7581ff9fe59ab65ad902cd656033839586a"
+  },
+  "official_model_card_sha256": "ceb5c79d59fd0bfca210220ef4b7c073553bea2079373ca7a7a91e8af5ad36c7",
+  "reproduction": {
+    "status": "lulus",
+    "reference_lock_sha256": "e3386a699383d014af64705de58edcc65bc9efcf3c8f12464bad65aa5be7610b",
+    "prediction_csv_sha256": "eb2f8de4fb2d8fed80a02526f4a9bec9d36c8c3fc1876df0ad29e90009c55df8",
+    "prediction_csv_byte_identical": true,
+    "float_precision": "round_trip",
+    "AP_from_csv": 0.6341761423849533,
+    "ROC_AUC_from_csv": 0.9161956427618931,
+    "test_probability_calls": 1,
+    "notebook_sha256": "bb8bc3fbd1c358144cb3bcea5ef69aad2c48d87c9d86a9c63373ab1f37836f58",
+    "run_path": "runs/reproduksi-o2aun0it"
+  },
+  "supervisor_report": {
+    "python": "3.13.5",
+    "scikit-learn": "1.8.0",
+    "model": "Logistic Regression",
+    "C": 10.0,
+    "class_weight": null,
+    "best_cv_AP_rounded": 0.45464,
+    "threshold": 0.5,
+    "test_evaluated": false
+  },
+  "local_sensitivity_guard": {
+    "run_path": "runs/sensitivitas-ho00sxyj",
+    "kernel_seconds": 16.434991300004185,
+    "environment_differences": [
+      "packages"
+    ],
+    "decision_matches_reference": false,
+    "best_cv_AP": 0.45462052527582386,
+    "grid_best_params": {
+      "klasifier__C": 1.0,
+      "klasifier__class_weight": null
+    },
+    "threshold": 0.5,
+    "test_probability_calls": 0,
+    "official_artifacts_unchanged": true
+  },
+  "simulated_decision_mismatch_guard": {
+    "what": "Kandidat C=10 diinjeksi ke keputusan setelah pengembangan untuk menguji penolakan persis.",
+    "environment_differences": [],
+    "decision_differences": [
+      "hyperparameters",
+      "grid_best_params"
+    ],
+    "test_probability_calls": 0,
+    "official_artifacts_unchanged": true
+  },
+  "package_installation": {
+    "status": "lulus",
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "requirements_sha256": "68c52dfd8b45feabd32f10ccfe49cdd648643649ab5c3dada82e852e22ebacae",
+    "pip_index": "https://pypi.org/simple",
+    "method": "Wheel pada venv bersih, pip install --only-binary=:all:, pip check, lalu Run All.",
+    "pip_check": "No broken requirements found.",
+    "installed_pinned_packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.8.0",
+      "ipython": "9.19.1",
+      "ipykernel": "7.4.0",
+      "nbformat": "5.11.1",
+      "nbclient": "0.11.0",
+      "jupyter-client": "8.10.0",
+      "matplotlib-inline": "0.2.2"
+    },
+    "clean_venv_run_all_seconds": 17.017255499995372,
+    "code_cells": 21,
+    "prediction_csv_sha256": "eb2f8de4fb2d8fed80a02526f4a9bec9d36c8c3fc1876df0ad29e90009c55df8",
+    "prediction_csv_byte_identical": true,
+    "fold_AP_grid_and_OOF_threshold_table_identical": true
+  },
+  "csv_metric_verification": {
+    "default_parser": {
+      "AP": 0.6341615120068439,
+      "ROC_AUC": 0.9161939109502452
+    },
+    "round_trip_parser": {
+      "AP": 0.6341761423849533,
+      "ROC_AUC": 0.9161956427618931
+    },
+    "round_trip_exact_match": true,
+    "default_minus_reference": {
+      "AP": -1.4630378109448117e-05,
+      "ROC_AUC": -1.7318116479758672e-06
+    }
+  }
+}
