@@ -26,6 +26,7 @@
 | 7 | Simulasi Telaah Pra-Sesi & Lembar Peer Review Resmi | **LULUS** | `Simulasi_PeerReview_Presentasi_Arlen_P15.md` berlabel jujur (*Roleplay Rekan oleh AI*). `241730003_Arlen_Prima_Dinova_PeerReview_P15.pdf` tepat **1 halaman A4**, tetap bersih tanpa data rekan fiktif. |
 | 8 | Repositori Publik & GitHub Pages aktif, bebas kredensial | **LULUS** | `https://github.com/arlendevID/ml-steel-energy-alarm-p15` (`PUBLIC`, terverifikasi `gh repo view`); tidak memuat `.env`, token, `Author_Agreement_Statement*`, maupun folder `contoh/`. |
 | 9 | Bebas kontaminasi data mahasiswa pada folder `contoh/` | **LULUS** | Pemindaian teks pada `.md`, `.csv`, `.py`, `.ipynb`, dan `.html` menemukan **0 kemunculan** identitas, dataset, atau angka mahasiswa contoh. |
+| 10 | PDF pendukung latihan, pitch 60 detik, & daftar revisi artikel | **LULUS** | `Panduan_Latihan_Arlen.pdf` (2 hal. A4), `Pitch_60_detik.pdf` (1 hal. A4), dan `Rencana_revisi_artikel.pdf` (1 hal. A4) telah diinspeksi visual seluruh halamannya. |
 
 ---
 
