@@ -27,14 +27,13 @@
 | 8 | Repositori Publik & GitHub Pages aktif, bebas kredensial | **LULUS** | `https://github.com/arlendevID/ml-steel-energy-alarm-p15` (`PUBLIC`, terverifikasi `gh repo view`); tidak memuat `.env`, token, `Author_Agreement_Statement*`, maupun folder `contoh/`. |
 | 9 | Bebas kontaminasi data mahasiswa pada folder `contoh/` | **LULUS** | Pemindaian teks pada `.md`, `.csv`, `.py`, `.ipynb`, dan `.html` menemukan **0 kemunculan** identitas, dataset, atau angka mahasiswa contoh. |
 | 10 | PDF pendukung latihan, pitch 60 detik, & daftar revisi artikel | **LULUS** | `Panduan_Latihan_Arlen.pdf` (2 hal. A4, seluruh checklist tercentang), `Pitch_60_detik.pdf` (1 hal. A4, tanpa footnote), dan `Rencana_revisi_artikel.pdf` (1 hal. A4, berisi data real `LT-06`). |
+| 11 | Status submission artikel JTIM terverifikasi | **LULUS** | Seluruh berkas P15 telah diperbarui ke status **Submitted (ID Manuskrip `#12378`, 24 Desember 2026, 16.55 WIB — tahap Submission / menunggu review)** sesuai bukti tangkapan layar OJS & email konfirmasi di `UAS Pembelajaran Mesin/bukti-submit/`. |
 
 ---
 
 ## 2. Daftar Tindakan Manual yang Masih Terbuka
 
 1. *(Opsional bila ada masukan tambahan dosen)*: catat pada baris `LT-07` `Log_Telaah_P15.csv` dan baris bawah `Rencana_revisi_artikel.pdf`.
-2. **Administrasi Artikel JTIM (Untuk Tahap UAS / Submission Jurnal):**
-   - Konfirmasi **nomor SK dan masa berlaku akreditasi SINTA 4** JTIM Polinema.
-   - Peroleh persetujuan tertulis penulis kedua (**Ahmad Tabrani**) atas pencantuman nama, urutan, kontribusi, dan versi naskah.
-   - Lengkapi kota, tanggal, dan tanda tangan pada `UAS Pembelajaran Mesin/artikel/Author_Agreement_Statement_Arlen_Prima_Dinova.docx`.
-   - Status artikel saat ini: **Draf (belum disubmit)**.
+2. **Tahap Review / Pasca-Submission Artikel JTIM (ID Manuskrip `#12378`):**
+   - Status saat ini: **Submitted** (24 Desember 2026, 16.55 WIB; tahap Submission — menunggu proses review/editorial; bukti di `UAS Pembelajaran Mesin/bukti-submit/`).
+   - Konfirmasi **nomor SK dan masa berlaku akreditasi SINTA 4** JTIM Polinema serta pantau koreksi metadata kontributor OJS (mis. peran penulis kedua & duplikasi nama tampilan di OJS) saat komunikasi dengan editor/reviewer.

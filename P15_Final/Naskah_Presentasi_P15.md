@@ -92,7 +92,7 @@
 ---
 
 ## Slide 10 — Kesimpulan serta Eksperimen Lanjutan *(6:45–7:25 | 40 detik)*
-**Isyarat visual:** Baca ringkas tiga kesimpulan, tiga eksperimen lanjutan, lalu tutup dengan status artikel Draf.
+**Isyarat visual:** Baca ringkas tiga kesimpulan, tiga eksperimen lanjutan, lalu tutup dengan status artikel **Submitted (ID #12378, 24 Desember 2026)**.
 
 > “Sebagai penutup: pertama, *Logistic Regression* berbasis kalender mengungguli baseline dari validasi silang hingga uji historis dengan waktu komputasi efisien. Kedua, kalibrasi yang wajar dan ambang OOF 0,50 menjaga kepatuhan kapasitas 0/65 hari. Ketiga, 94/94 FN di luar jam kerja membuktikan perlunya pengawasan manusia.  
-> Tiga eksperimen lanjutan paling bernilai adalah menambahkan fitur jadwal produksi pra-slot, menjalankan validasi prospektif pada periode atau fasilitas baru, serta mengonfirmasi biaya dan kapasitas riil bersama petugas energi. Artikel JTIM saat ini berstatus **Draf** dan belum disubmit. Terima kasih—selanjutnya saya lanjutkan ke demonstrasi pipeline selama tiga menit.”
+> Tiga eksperimen lanjutan paling bernilai adalah menambahkan fitur jadwal produksi pra-slot, menjalankan validasi prospektif pada periode atau fasilitas baru, serta mengonfirmasi biaya dan kapasitas riil bersama petugas energi. Artikel JTIM saat ini sudah berstatus **Submitted** dengan nomor manuskrip **#12378** per 24 Desember 2026 dan sedang menunggu proses review. Terima kasih—selanjutnya saya lanjutkan ke demonstrasi pipeline selama tiga menit.”

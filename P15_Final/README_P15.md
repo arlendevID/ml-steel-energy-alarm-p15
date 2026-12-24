@@ -3,7 +3,7 @@
 **Identitas:** Arlen Prima Dinova | **NIM:** `241730003` | **Kelas:** `5 INF A`  
 **Proyek:** Klasifikasi Konsumsi Energi Tinggi pada Industri Baja dengan Ambang Berbasis Biaya  
 **Dataset Utama:** `UAS Pembelajaran Mesin/data/Steel_industry_data.csv` (UCI, DOI `10.24432/C52G8C`, CC BY 4.0)  
-**Artikel Basis:** `UAS Pembelajaran Mesin/artikel/Artikel_JTIM_Arlen_Prima_Dinova.pdf` (Status: **Draf, belum disubmit**)
+**Artikel Basis:** `UAS Pembelajaran Mesin/artikel/Artikel_JTIM_Arlen_Prima_Dinova.docx` (Status: **Submitted — ID Manuskrip `#12378`, 24 Desember 2026, menunggu review**; bukti di `UAS Pembelajaran Mesin/bukti-submit/`)
 
 **Tautan Publik:**  
 - Repositori GitHub: https://github.com/arlendevID/ml-steel-energy-alarm-p15  
@@ -75,4 +75,4 @@ Notebook `241730003_Arlen_Prima_Dinova_P15_TugasML.ipynb` hanya membutuhkan `pyt
 ## Tindakan Manual yang Masih Diperlukan Sebelum Pengumpulan Akhir
 
 1. *(Opsional bila ada masukan tambahan dosen saat sesi)*: isi baris `LT-07` pada `Log_Telaah_P15.csv` serta bagian bawah `Rencana_revisi_artikel.pdf`.
-2. Untuk tahap *submission* artikel JTIM (bukan syarat selesai P15): peroleh persetujuan tertulis co-author (Ahmad Tabrani), konfirmasi nomor SK & masa berlaku akreditasi SINTA 4 JTIM, dan lengkapi tanda tangan `Author_Agreement_Statement_Arlen_Prima_Dinova.docx`.
+2. Untuk tahap lanjutan pasca-submission artikel JTIM (**ID `#12378`**, sudah *Submitted* 24 Des 2026): pantau proses review/editorial, konfirmasi nomor SK & masa berlaku akreditasi SINTA 4 JTIM, dan terapkan revisi `P1`–`P5` + `LT-06` bila diminta editor/reviewer.
